@@ -1,0 +1,4 @@
+{
+  "port": 9000,
+  "apiTarget": "http://localhost:9001"
+}

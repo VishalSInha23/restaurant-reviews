@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build and test output
+dist/
+coverage/
+*.tsbuildinfo
+
+# Environment (never commit real secrets; .env.example is committed)
+.env
+.env.*
+!.env.example
+
+# Local app settings (copied from the committed *.example.json files)
+app/brand.json
+app/dev-server.json
+
+# Uploaded images (runtime data)
+server/uploads/
+server/logs/
+
+# OS / editor
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# Claude
+.claude/
+
+# Prompts
+.prompts/

@@ -1,0 +1,43 @@
+{
+  "name": "restaurant-reviews",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "core",
+    "server",
+    "app"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "npm",
+      "version": ">=10.9.0",
+      "onFail": "warn"
+    }
+  },
+  "scripts": {
+    "dev:server": "npm run dev -w @restaurants/server",
+    "dev:app": "npm run dev -w @restaurants/app",
+    "build": "npm run build -w @restaurants/app && npm run build -w @restaurants/server",
+    "start": "npm start -w @restaurants/server",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.9.9",
+    "typescript": "^6.0.3"
+  },
+  "packageManager": "npm@12.2.0+sha512.66c2632a94e796649738b2d7894d710c2cc2e1696893823066687f6b0d8a52e5f2b54eeaeaa32ffdc513ecca1e49ff794a5c2ec3f9515d879f1b3182b291cf35",
+  "overrides": {
+    "@esbuild-kit/esm-loader": "npm:tsx@^4.21.0"
+  },
+  "allowScripts": {
+    "argon2": false,
+    "esbuild": false,
+    "fsevents": false
+  }
+}

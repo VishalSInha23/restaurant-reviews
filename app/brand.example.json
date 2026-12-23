@@ -1,0 +1,21 @@
+{
+  "name": "Restaurant Reviews",
+  "logo": "/brand/logo.svg",
+  "headerDisplay": "icon_text",
+  "fonts": { "body": "Plus Jakarta Sans", "heading": "Fraunces" },
+  "colors": {
+    "light": {
+      "primary": "#dc2626",
+      "secondary": "#404040",
+      "background": "#fafafa",
+      "paper": "#ffffff"
+    },
+    "dark": {
+      "primary": "#ef4444",
+      "secondary": "#a3a3a3",
+      "background": "#0a0a0a",
+      "paper": "#171717"
+    },
+    "rating": "#f5a623"
+  }
+}
